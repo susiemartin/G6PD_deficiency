@@ -12,7 +12,7 @@ EHR code lists for all clinical phenotypes used in the analysis are given in ICD
 EHR code lists used here that were previously published elsewhere are listed below with references:
 - All files within **EHR_codes/Diabetes**, **20002_cvd.txt**, **20002_hypertension.txt**, **20002_PCOS.txt**, **20003_blood_pressure_meds.txt**, **exeter_icd10_*.txt** - from Young et al. (2023; 2024)[^3][^4] **SNOMED_diabetes.csv** contains the SNOMED codes for the ‘DM_COD’ section of the v44 Quality and Outcomes Framework (QOF)[^5].
 - **MULTIPLY_*.csv** - from Eto et al. (2023)[^6]
-- **read_codes_pregnancy_Minassian_et_al.txt** - from Minassian et al. (2019)[^7]
+- **Minassian_read_codes_pregnancy.csv** - from Minassian et al. (2019)[^7]
 - **LSHTM_CVD_ICD10_codes.csv** - from Forbes et al. (2018)[^8]
 - **Ritchie_20003_*.csv** - from Ritchie et al. (2024)[^9]
 - **ICD10_smoking_status_Havard.csv** - from Havard et al. (2014)[^10]
